@@ -120,22 +120,22 @@ User Output
 
 ### 🏠 Home Page
 
-![Home Page](screenshots/homepage.png)
+![Home Page](screenshots/homepage.png.png)
 
 ---
 
 ### 🚀 Code Generation
 
-![Code Generation](screenshots/generate.png)
-(screenshots/generate2.png)
+![Code Generation](screenshots/generate.png.png)
+![Code Generation2](screenshots/generate2.png.png)
 ---
 
 ### 📖 Code Explanation
 
-![Code Explanation](screenshots/explain.png)
-(screenshots/explain2.png)
-(screenshots/explain3.png)
-(screenshots/explain4.png)
+![Code Explanation](screenshots/explain.png.png)
+![Code Explanation2](screenshots/explain2.png.png)
+![Code Explanation3](screenshots/explain3.png.png)
+![Code Explanation4](screenshots/explain4.png.png)
 
 
 
@@ -143,8 +143,8 @@ User Output
 
 ### 🐞 Code Debugging
 
-![Code Debugging](screenshots/debug.png)
-(screenshots/debug2.png)
+![Code Debugging](screenshots/debug.png.png)
+![Code Debugging2](screenshots/debug2.png.png)
 ---
 
 ### ⚡ Code Optimization
