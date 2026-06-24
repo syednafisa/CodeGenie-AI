@@ -127,24 +127,30 @@ User Output
 ### 🚀 Code Generation
 
 ![Code Generation](screenshots/generate.png)
-
+(screenshots/generate2.png)
 ---
 
 ### 📖 Code Explanation
 
 ![Code Explanation](screenshots/explain.png)
+(screenshots/explain2.png)
+(screenshots/explain3.png)
+(screenshots/explain4.png)
+
+
 
 ---
 
 ### 🐞 Code Debugging
 
 ![Code Debugging](screenshots/debug.png)
-
+(screenshots/debug2.png)
 ---
 
 ### ⚡ Code Optimization
 
 ![Code Optimization](screenshots/optimize.png)
+(screenshots/optimize2.png)
 
 ---
 
